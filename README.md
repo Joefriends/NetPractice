@@ -70,4 +70,4 @@ OSI layers.
 
 ### AI tools were used during this project for:
 
-Helping drafting this readme.
+Helping draft this readme.
